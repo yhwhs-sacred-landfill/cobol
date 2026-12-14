@@ -7,3 +7,7 @@ run:
 
 clean:
 	rm -f hello
+
+
+.PHONY: db
+db: ; @cat -- EDITING.md
